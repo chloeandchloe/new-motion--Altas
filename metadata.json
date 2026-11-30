@@ -1,0 +1,6 @@
+{
+  "name": "视觉图鉴 · Motion & Style Atlas",
+  "description": "面向视频包装创作者的白模动效图鉴、个人风格画板、风格融合实验室与混搭提示词工作台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
